@@ -120,15 +120,9 @@ export default function HeroSection() {
 
         <MotionWrapper>
           <div className="bg-gradient-to-r from-purple-500/10 to-pink-500/10 backdrop-blur-sm backdrop-filter p-4 rounded-lg border border-purple-500/20 dark:border-purple-500/10 shadow-sm">
-            <p className="text-muted-foreground pl-4 py-2 mb-4 relative">
-              <span className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-purple-500 to-pink-500 rounded-full"></span>
-              ¡Hola! Soy Leandro Rossetti, desarrollador de software full stack.
-              Actualmente trabajo desarrollando aplicaciones tanto en frontend como en backend. En el frontend utilizo tecnologías como HTML, CSS, JavaScript y React para crear interfaces dinámicas y centradas en la experiencia de usuario.
-
-              En el backend, trabajo con FastAPI, desarrollando APIs eficientes y escalables. Además, me encuentro cursando Java con el objetivo de ampliar mis conocimientos y poder incorporarlo a futuros proyectos.
-
-              Continúo formándome de manera constante para seguir creciendo profesionalmente y mejorar la calidad de las soluciones que desarrollo.
-            </p>
+            <p className="text-xl pl-4 py-2 mb-4 relative">
+              <span className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-purple-500 to-pink-500 rounded-full "></span>
+Desarrollador Full Stack enfocado en transformar ideas en aplicaciones robustas y escalables. Mi objetivo es crear soluciones digitales que combinen una experiencia de usuario impecable con una arquitectura técnica sólida.            </p>
           </div>
         </MotionWrapper>
       </div>

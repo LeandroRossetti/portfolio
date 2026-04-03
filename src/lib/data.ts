@@ -11,7 +11,7 @@ export const workExperience = [
     company: "SportClub",
     location: "Buenos Aires, Argentina",
     position: "Desarrollador de Software",
-    period: "Ene 2024 - Present",
+    period: "Ene 2024 - Presente",
     achievements: [
       "-Desarrollo de páginas webs para visualizar información del sistema interno .",
       "He trabajado principalmente en el front-end, donde desarrollé una aplicación web que consume datos de una API interna. Esta aplicación permite consultar información esencial y clasificada de más de 100.000 socios activos a partir de su DNI, facilitando una visualización clara y organizada para los usuarios internos.",
@@ -53,6 +53,15 @@ export const education = [
       "El Técnico Superior en Desarrollo de Software estará capacitado para producir software, lo que comprende su diseño detallado, reutilización del software  existentes o programándolos enteramente, y verificación unitaria, así como su depuración, optimización y mantenimiento. Este técnico podrá desempeñarse en organizaciones de diversos tipos: empresas que realizan desarrollo de software por encargo de organizaciones locales o extranjeras, que proveen software junto con otros servicios de asesoramiento y consultoría, y, en menor número, que desarrollan sus propios productos de software para vender en el país o en el exterior",
     ],
   },
+    {
+    institution: "EEST N°1",
+    location: "Buenos Aires, Argentina",
+    degree: "Tecnico en Informatica",
+    period: "Mar 2007 - Dic 2010",
+    achievements: [
+      "El Técnico en Informática Profesional y Personal es un graduado de nivel secundario técnico capacitado para instalar, mantener y configurar equipos, redes y software. Su perfil se centra en brindar soporte técnico, diagnosticar fallas y capacitar usuarios, actuando como nexo entre la tecnología y su uso eficiente en entornos personales o empresariales.",
+    ],
+  },
 ];
 export const skills = {
   programmingLanguages: [
@@ -60,21 +69,23 @@ export const skills = {
     "JavaScript",
     "Python",
     "C++",
-   
+
   ],
   frontendDevelopment: [
-    
+
     "Reactjs",
     "Astro",
     "Tailwind CSS",
     "HTML",
     "CSS",
+    "MaterialUI",
+    "Bootstrap"
 
   ],
-  backendDevelopment: ["Nodejs", "Expressjs","Django", "FastApi"],
-  databaseAndStorage: ["SQL SERVER", "MongoDb", "MySQL"],
+  backendDevelopment: ["Nodejs", "Expressjs", "Django", "FastApi"],
+  databaseAndStorage: ["SQL SERVER", "MongoDb", "MySQL", "SQL Lite", "Firebase"],
   cloudAndDevOps: ["AWS", "Google Cloud"],
-  toolsAndServices: ["Clerk (Auth)","Sanity (CMS)"],
+  toolsAndServices: ["Clerk (Auth)", "Sanity (CMS)"],
 };
 
 export const projects = [
@@ -91,11 +102,9 @@ export const projects = [
     title: "MicaTrainer",
     github: "https://github.com/LeandroRossetti/micastro",
     description: [
-      
       "Desarrollo de Landing Page creado con Astro.",
       "Se utilizo TailwindCSS para dar estilo.",
       "Desarrollado para personal trainner para mostrar su trabajo y poder captar clientes y ventas.",
-   
     ],
   },
 ];
@@ -105,35 +114,35 @@ export const awards = [
     name: "Desarrollo FrontEnd React",
     issuer: "CoderHouse",
     date: "Feb 2024",
-    type: "International",
+    type: "Internacional",
     position: "Second Place",
   },
   {
     name: "JavaScript",
     issuer: "CoderHouse",
     date: "Mar 2022",
-    type: "National",
+    type: "Nacional",
     position: "Second Runner-up",
   },
   {
     name: "Desarrollo Web",
     issuer: "Coderhouse",
     date: "Jun 2021",
-    type: "National",
+    type: "Nacional",
     position: "First Runner-up",
   },
   {
     name: "Argentina Programa",
     issuer: "Ministerio de Desarrollo Productivo",
     date: "Ene 2021",
-    type: "National",
+    type: "Nacional",
     position: "First Prize",
   },
   {
     name: "Introducción a C#.NET",
     issuer: "EducacionIT",
     date: "Sep 2022",
-    type: "National",
+    type: "Nacional",
     position: "Second Prize",
   },
 ];
